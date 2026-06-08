@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scientific Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+
+  <main class="app-shell">
+    <header class="app-header">
+      <p class="eyebrow">Precision Tools</p>
+      <h1>Scientific Calculator</h1>
+    </header>
+
+    <section class="calculator" aria-label="Scientific calculator">
+      <div class="display-wrap">
+        <label for="display" class="sr-only">Expression display</label>
+        <input id="display" class="display" type="text" inputmode="none" readonly value="0" />
+      </div>
+
+      <div class="keypad" role="group" aria-label="Calculator keys">
+        <button type="button" class="key key-op" data-action="mode" data-value="deg">DEG</button>
+        <button type="button" class="key key-op" data-action="memory" data-value="mc">MC</button>
+        <button type="button" class="key key-op" data-action="memory" data-value="mr">MR</button>
+        <button type="button" class="key key-op" data-action="memory" data-value="mplus">M+</button>
+        <button type="button" class="key key-op" data-action="memory" data-value="mminus">M-</button>
+
+        <button type="button" class="key key-op" data-action="const" data-value="PI">π</button>
+        <button type="button" class="key key-op" data-action="const" data-value="E">e</button>
+        <button type="button" class="key key-op" data-action="func" data-value="sqrt">√</button>
+        <button type="button" class="key key-op" data-action="func" data-value="abs">|x|</button>
+        <button type="button" class="key key-danger" data-action="clear">C</button>
+
+        <button type="button" class="key key-op" data-action="func" data-value="sin">sin</button>
+        <button type="button" class="key key-op" data-action="func" data-value="cos">cos</button>
+        <button type="button" class="key key-op" data-action="func" data-value="tan">tan</button>
+        <button type="button" class="key key-op" data-action="func" data-value="log">log</button>
+        <button type="button" class="key key-op" data-action="delete">⌫</button>
+
+        <button type="button" class="key key-op" data-action="func" data-value="asin">asin</button>
+        <button type="button" class="key key-op" data-action="func" data-value="acos">acos</button>
+        <button type="button" class="key key-op" data-action="func" data-value="atan">atan</button>
+        <button type="button" class="key key-op" data-action="func" data-value="ln">ln</button>
+        <button type="button" class="key key-op" data-action="op" data-value="/">÷</button>
+
+        <button type="button" class="key" data-action="num" data-value="7">7</button>
+        <button type="button" class="key" data-action="num" data-value="8">8</button>
+        <button type="button" class="key" data-action="num" data-value="9">9</button>
+        <button type="button" class="key key-op" data-action="op" data-value="*">×</button>
+        <button type="button" class="key key-op" data-action="func" data-value="pow">xʸ</button>
+
+        <button type="button" class="key" data-action="num" data-value="4">4</button>
+        <button type="button" class="key" data-action="num" data-value="5">5</button>
+        <button type="button" class="key" data-action="num" data-value="6">6</button>
+        <button type="button" class="key key-op" data-action="op" data-value="-">−</button>
+        <button type="button" class="key key-op" data-action="func" data-value="fact">n!</button>
+
+        <button type="button" class="key" data-action="num" data-value="1">1</button>
+        <button type="button" class="key" data-action="num" data-value="2">2</button>
+        <button type="button" class="key" data-action="num" data-value="3">3</button>
+        <button type="button" class="key key-op" data-action="op" data-value="+">+</button>
+        <button type="button" class="key key-op" data-action="op" data-value="%">mod</button>
+
+        <button type="button" class="key key-op" data-action="paren" data-value="(">(</button>
+        <button type="button" class="key" data-action="num" data-value="0">0</button>
+        <button type="button" class="key" data-action="dot" data-value=".">.</button>
+        <button type="button" class="key key-op" data-action="paren" data-value=")">)</button>
+        <button type="button" class="key key-equals" data-action="equals">=</button>
+      </div>
+    </section>
+
+    <p class="signature">Created with Github Copilot</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
